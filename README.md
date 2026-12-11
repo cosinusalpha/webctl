@@ -1,7 +1,7 @@
 # webctl
 
 > [!IMPORTANT]
-> webctl is archived and no longer maintained. I recommend
+> webctl is no longer maintained. I recommend
 > [Playwright CLI](https://github.com/microsoft/playwright-cli), which has become
 > very good, for CLI-based browser automation, or [TinyFish](https://www.tinyfish.ai/)
 > for hosted web-agent workflows.
